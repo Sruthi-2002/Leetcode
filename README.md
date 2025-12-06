@@ -1,0 +1,2 @@
+# Leetcode
+Leetcode weekly assignments
